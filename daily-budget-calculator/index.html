@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Daily Budget Calculator: Safe Spend Until Salary Day · KharchaPeti</title>
+  <meta name="description" content="Free daily budget calculator for India. Enter your salary, bills, savings and next salary date to see how much you can safely spend each day. No sign-up.">
+  <meta name="theme-color" content="#087A55">
+  <link rel="icon" type="image/png" href="/assets/favicon.png">
+  <link rel="apple-touch-icon" href="/assets/icon-192.png">
+  <link rel="canonical" href="https://kharchapeti.com/daily-budget-calculator/">
+  <link rel="alternate" hreflang="en-IN" href="https://kharchapeti.com/daily-budget-calculator/">
+  <link rel="alternate" hreflang="hi-Latn-IN" href="https://kharchapeti.com/roz-ka-safe-kharch/">
+  <link rel="alternate" hreflang="x-default" href="https://kharchapeti.com/daily-budget-calculator/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="KharchaPeti">
+  <meta property="og:title" content="How much can you spend each day until salary?">
+  <meta property="og:description" content="Free daily budget calculator for India. Enter your salary, bills, savings and next salary date to see how much you can safely spend each day. No sign-up.">
+  <meta property="og:url" content="https://kharchapeti.com/daily-budget-calculator/">
+  <meta property="og:image" content="https://kharchapeti.com/assets/share.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="KharchaPeti app showing ₹1,308 safe to spend today">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="stylesheet" href="/assets/site.css?v=3">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="/"><img src="/assets/icon-192.png" alt=""><span>KharchaPeti<span class="tm">™</span></span></a>
+      <nav class="nav" aria-label="Main">
+        <a href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 3l9 8"/><path d="M5.5 9.5V20h13V9.5"/><path d="M10 20v-6h4v6"/></svg><span>Home</span></a>
+        <a href="/#features"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="3.5" width="7" height="7" rx="1.5"/><rect x="3.5" y="13.5" width="7" height="7" rx="1.5"/><rect x="13.5" y="13.5" width="7" height="7" rx="1.5"/></svg><span>Features</span></a>
+        <a class="hide-sm" href="/#privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V7.5a4 4 0 0 1 8 0v3"/></svg><span>Privacy</span></a>
+        <a href="/daily-budget-calculator/" aria-current="page"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2.5"/><path d="M8.5 7.5h7M8.5 12h.01M12 12h.01M15.5 12h.01M8.5 16.5h.01M12 16.5h.01M15.5 16.5h.01"/></svg><span>Calculator</span></a>
+        <a href="/privacy"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.5 3.1 7.9 7.5 9.5 4.4-1.6 7.5-5 7.5-9.5V6z"/><path d="m9 12 2.2 2.2L15.2 10"/></svg><span>Privacy policy</span></a>
+        <a href="/terms"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5h8.5L19 8v12.5H6z"/><path d="M14 3.5V8.5h5"/><path d="M9 13h7M9 16.5h7"/></svg><span>Terms</span></a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="calc-page">
+      <div class="wrap">
+        <div class="calc-intro">
+          <h1>How much can you spend each day until salary?</h1>
+          <p class="lead">Enter your numbers and get one safe amount per day. It is free, needs no sign-up, and nothing you type leaves this page.</p>
+          <a class="lang" href="/roz-ka-safe-kharch/" lang="hi-Latn-IN" hreflang="hi-Latn-IN">Hinglish mein dekhein</a>
+        </div>
+        <div class="calc">
+          <form id="calc" data-need-salary="Enter your monthly salary to see your daily amount." data-need-date="Choose your next salary date, from tomorrow up to 62 days ahead." data-until="for the next {days} days, counting today" data-last-day="for today. Salary comes tomorrow!" data-left="You have {amount} left to spend before your next salary." data-zero="Everything is already set aside. Nothing is left for extra spending." data-short="You are {amount} short this month. See if a bill, saving or purchase can wait.">
+            <p class="note">Sample numbers are filled in. Change them to yours.</p>
+            <div class="field">
+              <label for="salary">Monthly salary in hand</label>
+              <div class="money"><span aria-hidden="true">₹</span><input id="salary" type="text" inputmode="numeric" autocomplete="off" value="50,000"></div>
+            </div>
+            <div class="field">
+              <label for="spent">Spent so far since your last salary</label>
+              <div class="money"><span aria-hidden="true">₹</span><input id="spent" type="text" inputmode="numeric" autocomplete="off" value="18,000" aria-describedby="spent-hint"></div>
+              <small id="spent-hint">Include bills you have already paid.</small>
+            </div>
+            <div class="field">
+              <label for="bills">Bills and EMIs still to pay</label>
+              <div class="money"><span aria-hidden="true">₹</span><input id="bills" type="text" inputmode="numeric" autocomplete="off" value="12,000" aria-describedby="bills-hint"></div>
+              <small id="bills-hint">Rent, EMI, electricity, recharge and similar.</small>
+            </div>
+            <div class="field">
+              <label for="savings">Savings to keep aside</label>
+              <div class="money"><span aria-hidden="true">₹</span><input id="savings" type="text" inputmode="numeric" autocomplete="off" value="5,000"></div>
+            </div>
+            <div class="field">
+              <label for="payday">Next salary date</label>
+              <input id="payday" type="date">
+            </div>
+          </form>
+          <div id="result" class="result" aria-live="polite">
+            <h2>Safe to spend</h2>
+            <p class="message"></p>
+            <div class="answer">
+              <p class="big"><span class="amount"></span> <span class="per">/ day</span></p>
+              <p class="until"></p>
+              <div class="bar" aria-hidden="true"><i class="spent"></i><i class="bills"></i><i class="savings"></i><i class="left"></i></div>
+              <ul class="legend"><li class="spent">Spent <b></b></li><li class="bills">Bills <b></b></li><li class="savings">Savings <b></b></li><li class="left">Left to spend <b></b></li></ul>
+              <p class="advice"></p>
+            </div>
+            <noscript><p>This calculator needs JavaScript. Please turn it on in your browser.</p></noscript>
+            <a class="btn outline" href="https://wa.me/?text=How%20much%20can%20you%20safely%20spend%20each%20day%20until%20salary%3F%20Try%20this%20free%20calculator%3A%20https%3A//kharchapeti.com/daily-budget-calculator/">Share this calculator on WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section band">
+      <div class="wrap">
+        <h2>How the calculation works</h2>
+        <ol class="cards steps">
+          <li class="card"><h3>Start with your salary</h3><p>Use the amount that reaches your bank account.</p></li>
+          <li class="card"><h3>Set aside what is not yours to spend</h3><p>Take away what you have spent, the bills still to pay and your savings.</p></li>
+          <li class="card"><h3>Divide by the days left</h3><p>The rest is split equally over the days until your next salary, counting today.</p></li>
+        </ol>
+        <p class="example"><strong>Example:</strong> Salary ₹50,000, spent ₹18,000, bills ₹12,000 and savings ₹5,000 leaves ₹15,000. With 15 days to go, that is ₹1,000 a day.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap faq">
+        <h2>Common questions</h2>
+        <div>
+          <details><summary>What if I spend more than the daily amount today?</summary><p>Add it to “Spent so far” and check again tomorrow. The amount for the remaining days will be lower, so you can adjust early.</p></details>
+          <details><summary>Should I add rent if I have already paid it?</summary><p>Yes, under “Spent so far”. Rent you still have to pay goes under “Bills and EMIs still to pay”. Count it only once.</p></details>
+          <details><summary>Is my salary saved anywhere?</summary><p>No. The calculation happens in your browser. Your numbers are not sent to us or saved, and they disappear when you close the page.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="promo">
+          <div>
+            <h2>Get this number every day, without typing it all again</h2>
+            <p>The KharchaPeti app keeps your bills, savings and spending together and updates your safe amount as you go. Coming soon on Google Play.</p>
+          </div>
+          <a class="btn" href="https://www.instagram.com/kharchapeti/">Follow @kharchapeti for launch day</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 KharchaPeti. Designed by Porush Sharma.<br>KharchaPeti is a trademark of Porush Sharma.</span>
+      <span><a href="/privacy">Privacy policy</a> · <a href="/terms">Terms of use</a> · <a href="mailto:support@kharchapeti.com">support@kharchapeti.com</a> · <a href="https://www.instagram.com/kharchapeti/">Instagram</a></span>
+    </div>
+  </footer>
+  <script src="/assets/calculator.js?v=1" defer></script>
+</body>
+</html>

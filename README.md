@@ -11,3 +11,7 @@ Keep `privacy.html` true to what the app does. Update it (and the "Last updated"
 handling data differently, for example when cloud backup or sign-in ships.
 
 Source of truth: this repo is what GitHub Pages serves at kharchapeti.com. The app repo keeps a copy under website/.
+
+Calculator: `daily-budget-calculator/` (English) and `roz-ka-safe-kharch/` (Hinglish) share `assets/calculator.js`. Keep its sum
+the same as the app's `SafeToSpend`. When a page is added or removed, update `sitemap.xml`.
+`assets/share.jpg` (1200x630) is the picture WhatsApp and other apps show for shared links.
