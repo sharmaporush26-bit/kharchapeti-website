@@ -68,11 +68,6 @@ img { max-width: 100%; height: auto; }
 .phone { border-radius: 34px; border: 9px solid #172B24; overflow: hidden; box-shadow: 0 24px 60px rgba(23, 43, 36, .18); background: var(--bg); }
 .phone img { display: block; width: 100%; }
 
-.about .phone { justify-self: center; width: min(320px, 72vw); }
-.about .lead strong { color: var(--text); }
-.about h2 { margin: 1.4em 0 .4em; font-size: 1.35rem; }
-.about p { max-width: 38em; }
-
 /* App screen carousel. Without JavaScript only the first screen shows. */
 .carousel { --phone: clamp(220px, 19vw, 330px); position: relative; text-align: center; min-width: 0; }
 .stage { position: relative; display: grid; justify-items: center; touch-action: pan-y; }
