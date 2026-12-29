@@ -52,8 +52,11 @@ img { max-width: 100%; height: auto; }
 .nav svg, .controls svg, .promise svg { width: 18px; height: 18px; flex: none; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 :focus-visible { outline: 3px solid var(--amber); outline-offset: 2px; border-radius: 6px; }
 .site-footer { margin-top: 72px; padding: 32px 0 40px; border-top: 1px solid var(--line); color: var(--muted); font-size: .92rem; }
-.site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; }
+.site-footer .wrap { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; }
 .site-footer a { color: var(--muted); }
+.site-footer .social { display: flex; flex-wrap: wrap; gap: 6px 20px; }
+.site-footer .social a { display: inline-flex; align-items: center; gap: 6px; padding: 4px 0; }
+.site-footer .social svg { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
 
 /* Landing */
 .hero { padding: 48px 0 40px; overflow-x: clip; }
